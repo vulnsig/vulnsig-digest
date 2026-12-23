@@ -15,8 +15,8 @@ export async function generateSummary(
   );
 
   const response = await client.messages.create({
-    model: "claude-opus-5-5",
-    // Opus 5.5 thinks by default and thinking tokens come out of max_tokens,
+    model: "claude-opus-5-6",
+    // Opus 5.6 thinks by default and thinking tokens come out of max_tokens,
     // so leave headroom above what the summary itself needs.
     max_tokens: 4096,
     system: SUMMARY_SYSTEM_PROMPT,
