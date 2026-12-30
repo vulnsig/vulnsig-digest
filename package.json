@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "email dev -d preview -p 3000",
-    "bundle": "esbuild src/handler.ts --bundle --platform=node --target=node22 --format=cjs --jsx=automatic --external:@aws-sdk/client-s3 --outfile=dist/handler.js",
+    "bundle": "esbuild src/handler.ts --bundle --platform=node --target=node26 --format=cjs --jsx=automatic --external:@aws-sdk/client-s3 --outfile=dist/handler.js",
     "curate": "tsx src/curate-debug.ts",
     "test": "vitest run",
     "lint": "eslint . && tsc --noEmit",
